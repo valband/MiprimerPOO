@@ -9,7 +9,7 @@ class CuentaBancaria:
         self.saldo += monto
         print(f"Se depositaron ${monto:.2f}. Saldo actual: ${self.saldo:.2f}")
 
-    # Método pretirar
+    # Método retirar
     def retirar(self, monto):
         if monto <= self.saldo:
             self.saldo -= monto
